@@ -14,16 +14,16 @@ public:
 
 int main() {
     try {
-        int edad;
+        int age;
         cout << "Ingrese su edad: ";
-        cin >> edad;
+        cin >> age;
 
         // Verificamos la edad
-        if (edad < 0 || edad > 120) {
+        if (age < 0 || age > 120) {
             throw EdadInvalidaException(); // Lanzamos la excepción
         }
 
-        cout << "Edad válida: " << edad << endl;
+        cout << "Edad válida: " << age << endl;
     }
     catch (const EdadInvalidaException& e) {
         cout << e.what() << endl; // Mostrar exepcion
