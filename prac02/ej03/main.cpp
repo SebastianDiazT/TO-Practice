@@ -7,7 +7,6 @@ int main() {
     std::string nombre;
     std::cout << "Ingrese el nombre del archivo: ";
     std::getline(std::cin, nombre);
-
     try {
         std::ifstream in;
         in.exceptions(std::ios::failbit | std::ios::badbit);
@@ -23,6 +22,5 @@ int main() {
         std::cout << "Error al abrir/leer \"" << nombre << "\": archivo inexistente o inaccesible.\n";
         std::cout << "[INFO] Continuando la ejecucion sin el archivo...\n";
     }
-
     return 0;
 } 
