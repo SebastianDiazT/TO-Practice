@@ -1,0 +1,7 @@
+Ana 20 15.5
+Carlos 22 13.8
+Maria 19 17.2
+Luis 21 14.6
+Sebastian 21 20
+Mayte 20 18
+Stefany 19 14
