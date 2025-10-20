@@ -1,0 +1,26 @@
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+
+# Build folders
+/build/
+bin/
+debug/
+release/
+
+# Temporary / backup files
+*.log
+*.tmp
+*.bak
+*~
+*.swp
+
+# macOS and Windows system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
