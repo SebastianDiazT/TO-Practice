@@ -22,7 +22,7 @@ int main() {
     cout << "Ingrese un valor para mostrar los numeros mayores: ";
     cin >> val;
 
-    cout << "Numeros mayores que " << valor << ": ";
+    cout << "Numeros mayores que " << val << ": ";
     for_each(numbers.begin(), numbers.end(),
              [val](int n) {
                  if (n > val) cout << n << " ";
